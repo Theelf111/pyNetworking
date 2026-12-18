@@ -6,7 +6,7 @@
   inherit (pythonPkgs) buildPythonPackage rsa cryptography;
 in
   buildPythonPackage (final: {
-    pname = "py-networking";
+    pname = "pyNetworking";
     version = "0.1";
 
     src = ./.;
